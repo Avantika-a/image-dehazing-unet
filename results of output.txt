@@ -1,0 +1,1228 @@
+Image 1: PSNR = 24.52 dB
+Image 2: PSNR = 22.37 dB
+Image 3: PSNR = 25.12 dB
+Image 4: PSNR = 25.95 dB
+Image 5: PSNR = 24.95 dB
+Image 6: PSNR = 23.67 dB
+Image 7: PSNR = 20.46 dB
+Image 8: PSNR = 19.01 dB
+Image 9: PSNR = 23.26 dB
+Image 10: PSNR = 21.15 dB
+Image 11: PSNR = 21.36 dB
+Image 12: PSNR = 23.97 dB
+Image 13: PSNR = 23.36 dB
+Image 14: PSNR = 24.13 dB
+Image 15: PSNR = 20.72 dB
+Image 16: PSNR = 19.17 dB
+Image 17: PSNR = 23.84 dB
+Image 18: PSNR = 26.87 dB
+Image 19: PSNR = 23.60 dB
+Image 20: PSNR = 27.89 dB
+Image 21: PSNR = 24.55 dB
+Image 22: PSNR = 25.69 dB
+Image 23: PSNR = 23.23 dB
+Image 24: PSNR = 26.75 dB
+Image 25: PSNR = 23.02 dB
+Image 26: PSNR = 22.08 dB
+Image 27: PSNR = 26.00 dB
+Image 28: PSNR = 22.84 dB
+Image 29: PSNR = 22.14 dB
+Image 30: PSNR = 25.38 dB
+Image 31: PSNR = 30.09 dB
+Image 32: PSNR = 21.14 dB
+Image 33: PSNR = 22.37 dB
+Image 34: PSNR = 23.62 dB
+Image 35: PSNR = 26.49 dB
+Image 36: PSNR = 22.40 dB
+Image 37: PSNR = 22.99 dB
+Image 38: PSNR = 25.45 dB
+Image 39: PSNR = 25.95 dB
+Image 40: PSNR = 25.34 dB
+Image 41: PSNR = 22.13 dB
+Image 42: PSNR = 23.80 dB
+Image 43: PSNR = 27.14 dB
+Image 44: PSNR = 22.29 dB
+Image 45: PSNR = 22.85 dB
+Image 46: PSNR = 20.04 dB
+Image 47: PSNR = 24.72 dB
+Image 48: PSNR = 21.60 dB
+Image 49: PSNR = 21.40 dB
+Image 50: PSNR = 27.59 dB
+Image 51: PSNR = 19.60 dB
+Image 52: PSNR = 23.86 dB
+Image 53: PSNR = 24.52 dB
+Image 54: PSNR = 25.60 dB
+Image 55: PSNR = 21.84 dB
+Image 56: PSNR = 24.18 dB
+Image 57: PSNR = 22.14 dB
+Image 58: PSNR = 22.24 dB
+Image 59: PSNR = 25.53 dB
+Image 60: PSNR = 21.20 dB
+Image 61: PSNR = 24.46 dB
+Image 62: PSNR = 21.72 dB
+Image 63: PSNR = 23.96 dB
+Image 64: PSNR = 22.75 dB
+Image 65: PSNR = 24.83 dB
+Image 66: PSNR = 20.98 dB
+Image 67: PSNR = 26.86 dB
+Image 68: PSNR = 23.56 dB
+Image 69: PSNR = 24.44 dB
+Image 70: PSNR = 24.63 dB
+Image 71: PSNR = 27.14 dB
+Image 72: PSNR = 21.99 dB
+Image 73: PSNR = 21.87 dB
+Image 74: PSNR = 24.21 dB
+Image 75: PSNR = 24.31 dB
+Image 76: PSNR = 18.12 dB
+Image 77: PSNR = 23.16 dB
+Image 78: PSNR = 18.90 dB
+Image 79: PSNR = 25.14 dB
+Image 80: PSNR = 22.10 dB
+Image 81: PSNR = 19.41 dB
+Image 82: PSNR = 22.21 dB
+Image 83: PSNR = 24.34 dB
+Image 84: PSNR = 27.09 dB
+Image 85: PSNR = 23.88 dB
+Image 86: PSNR = 26.11 dB
+Image 87: PSNR = 21.18 dB
+Image 88: PSNR = 21.26 dB
+Image 89: PSNR = 20.99 dB
+Image 90: PSNR = 21.41 dB
+Image 91: PSNR = 15.07 dB
+Image 92: PSNR = 21.57 dB
+Image 93: PSNR = 27.17 dB
+Image 94: PSNR = 23.68 dB
+Image 95: PSNR = 22.61 dB
+Image 96: PSNR = 22.77 dB
+Image 97: PSNR = 22.29 dB
+Image 98: PSNR = 19.87 dB
+Image 99: PSNR = 19.14 dB
+Image 100: PSNR = 21.34 dB
+Image 101: PSNR = 23.52 dB
+Image 102: PSNR = 24.75 dB
+Image 103: PSNR = 23.67 dB
+Image 104: PSNR = 26.94 dB
+Image 105: PSNR = 22.37 dB
+Image 106: PSNR = 25.50 dB
+Image 107: PSNR = 24.95 dB
+Image 108: PSNR = 22.76 dB
+Image 109: PSNR = 22.54 dB
+Image 110: PSNR = 21.02 dB
+Image 111: PSNR = 14.70 dB
+Image 112: PSNR = 26.98 dB
+Image 113: PSNR = 23.59 dB
+Image 114: PSNR = 22.22 dB
+Image 115: PSNR = 27.22 dB
+Image 116: PSNR = 23.03 dB
+Image 117: PSNR = 20.53 dB
+Image 118: PSNR = 22.17 dB
+Image 119: PSNR = 22.01 dB
+Image 120: PSNR = 13.66 dB
+Image 121: PSNR = 19.51 dB
+Image 122: PSNR = 21.17 dB
+Image 123: PSNR = 20.04 dB
+Image 124: PSNR = 26.56 dB
+Image 125: PSNR = 27.38 dB
+Image 126: PSNR = 20.22 dB
+Image 127: PSNR = 20.36 dB
+Image 128: PSNR = 23.13 dB
+Image 129: PSNR = 20.21 dB
+Image 130: PSNR = 19.87 dB
+Image 131: PSNR = 20.45 dB
+Image 132: PSNR = 19.13 dB
+Image 133: PSNR = 21.54 dB
+Image 134: PSNR = 22.49 dB
+Image 135: PSNR = 18.84 dB
+Image 136: PSNR = 24.69 dB
+Image 137: PSNR = 21.79 dB
+Image 138: PSNR = 20.61 dB
+Image 139: PSNR = 19.69 dB
+Image 140: PSNR = 21.99 dB
+Image 141: PSNR = 21.57 dB
+Image 142: PSNR = 22.44 dB
+Image 143: PSNR = 24.41 dB
+Image 144: PSNR = 20.29 dB
+Image 145: PSNR = 27.37 dB
+Image 146: PSNR = 23.24 dB
+Image 147: PSNR = 25.68 dB
+Image 148: PSNR = 24.57 dB
+Image 149: PSNR = 23.24 dB
+Image 150: PSNR = 18.84 dB
+Image 151: PSNR = 22.95 dB
+Image 152: PSNR = 23.87 dB
+Image 153: PSNR = 21.51 dB
+Image 154: PSNR = 21.92 dB
+Image 155: PSNR = 26.52 dB
+Image 156: PSNR = 25.53 dB
+Image 157: PSNR = 25.20 dB
+Image 158: PSNR = 22.68 dB
+Image 159: PSNR = 18.76 dB
+Image 160: PSNR = 20.29 dB
+Image 161: PSNR = 24.42 dB
+Image 162: PSNR = 18.83 dB
+Image 163: PSNR = 23.42 dB
+Image 164: PSNR = 24.21 dB
+Image 165: PSNR = 23.91 dB
+Image 166: PSNR = 23.79 dB
+Image 167: PSNR = 20.47 dB
+Image 168: PSNR = 21.78 dB
+Image 169: PSNR = 28.91 dB
+Image 170: PSNR = 26.66 dB
+Image 171: PSNR = 22.69 dB
+Image 172: PSNR = 18.74 dB
+Image 173: PSNR = 21.96 dB
+Image 174: PSNR = 18.89 dB
+Image 175: PSNR = 25.63 dB
+Image 176: PSNR = 24.01 dB
+Image 177: PSNR = 23.02 dB
+Image 178: PSNR = 24.59 dB
+Image 179: PSNR = 16.57 dB
+Image 180: PSNR = 23.63 dB
+Image 181: PSNR = 23.75 dB
+Image 182: PSNR = 18.89 dB
+Image 183: PSNR = 23.04 dB
+Image 184: PSNR = 22.07 dB
+Image 185: PSNR = 20.85 dB
+Image 186: PSNR = 25.75 dB
+Image 187: PSNR = 22.68 dB
+Image 188: PSNR = 23.19 dB
+Image 189: PSNR = 21.29 dB
+Image 190: PSNR = 17.04 dB
+Image 191: PSNR = 21.34 dB
+Image 192: PSNR = 27.61 dB
+Image 193: PSNR = 21.73 dB
+Image 194: PSNR = 21.56 dB
+Image 195: PSNR = 18.85 dB
+Image 196: PSNR = 23.60 dB
+Image 197: PSNR = 25.57 dB
+Image 198: PSNR = 20.08 dB
+Image 199: PSNR = 21.06 dB
+Image 200: PSNR = 25.81 dB
+Image 201: PSNR = 22.75 dB
+Image 202: PSNR = 26.07 dB
+Image 203: PSNR = 26.85 dB
+Image 204: PSNR = 21.06 dB
+Image 205: PSNR = 21.24 dB
+Image 206: PSNR = 22.54 dB
+Image 207: PSNR = 20.54 dB
+Image 208: PSNR = 28.37 dB
+Image 209: PSNR = 22.86 dB
+Image 210: PSNR = 25.61 dB
+Image 211: PSNR = 26.92 dB
+Image 212: PSNR = 23.89 dB
+Image 213: PSNR = 26.60 dB
+Image 214: PSNR = 27.53 dB
+Image 215: PSNR = 23.42 dB
+Image 216: PSNR = 24.82 dB
+Image 217: PSNR = 25.45 dB
+Image 218: PSNR = 26.52 dB
+Image 219: PSNR = 23.28 dB
+Image 220: PSNR = 24.99 dB
+Image 221: PSNR = 21.77 dB
+Image 222: PSNR = 27.12 dB
+Image 223: PSNR = 20.78 dB
+Image 224: PSNR = 23.17 dB
+Image 225: PSNR = 24.38 dB
+Image 226: PSNR = 20.40 dB
+Image 227: PSNR = 25.50 dB
+Image 228: PSNR = 26.32 dB
+Image 229: PSNR = 22.22 dB
+Image 230: PSNR = 26.06 dB
+Image 231: PSNR = 20.66 dB
+Image 232: PSNR = 26.40 dB
+Image 233: PSNR = 26.93 dB
+Image 234: PSNR = 25.39 dB
+Image 235: PSNR = 23.64 dB
+Image 236: PSNR = 18.68 dB
+Image 237: PSNR = 21.20 dB
+Image 238: PSNR = 27.55 dB
+Image 239: PSNR = 17.98 dB
+Image 240: PSNR = 23.28 dB
+Image 241: PSNR = 24.88 dB
+Image 242: PSNR = 26.12 dB
+Image 243: PSNR = 15.86 dB
+Image 244: PSNR = 22.32 dB
+Image 245: PSNR = 23.51 dB
+Image 246: PSNR = 25.74 dB
+Image 247: PSNR = 26.81 dB
+Image 248: PSNR = 24.43 dB
+Image 249: PSNR = 24.89 dB
+Image 250: PSNR = 20.70 dB
+Image 251: PSNR = 19.89 dB
+Image 252: PSNR = 22.64 dB
+Image 253: PSNR = 19.12 dB
+Image 254: PSNR = 22.47 dB
+Image 255: PSNR = 25.32 dB
+Image 256: PSNR = 21.81 dB
+Image 257: PSNR = 23.24 dB
+Image 258: PSNR = 20.53 dB
+Image 259: PSNR = 22.13 dB
+Image 260: PSNR = 26.76 dB
+Image 261: PSNR = 23.89 dB
+Image 262: PSNR = 24.01 dB
+Image 263: PSNR = 25.58 dB
+Image 264: PSNR = 24.37 dB
+Image 265: PSNR = 22.25 dB
+Image 266: PSNR = 22.70 dB
+Image 267: PSNR = 20.48 dB
+Image 268: PSNR = 20.33 dB
+Image 269: PSNR = 22.53 dB
+Image 270: PSNR = 21.33 dB
+Image 271: PSNR = 22.96 dB
+Image 272: PSNR = 23.25 dB
+Image 273: PSNR = 23.94 dB
+Image 274: PSNR = 24.82 dB
+Image 275: PSNR = 21.77 dB
+Image 276: PSNR = 20.17 dB
+Image 277: PSNR = 22.45 dB
+Image 278: PSNR = 21.87 dB
+Image 279: PSNR = 25.46 dB
+Image 280: PSNR = 15.14 dB
+Image 281: PSNR = 23.00 dB
+Image 282: PSNR = 19.72 dB
+Image 283: PSNR = 18.41 dB
+Image 284: PSNR = 24.62 dB
+Image 285: PSNR = 17.22 dB
+Image 286: PSNR = 19.22 dB
+Image 287: PSNR = 23.81 dB
+Image 288: PSNR = 20.57 dB
+Image 289: PSNR = 25.61 dB
+Image 290: PSNR = 22.52 dB
+Image 291: PSNR = 22.54 dB
+Image 292: PSNR = 22.03 dB
+Image 293: PSNR = 25.75 dB
+Image 294: PSNR = 24.66 dB
+Image 295: PSNR = 21.00 dB
+Image 296: PSNR = 25.81 dB
+Image 297: PSNR = 25.91 dB
+Image 298: PSNR = 26.80 dB
+Image 299: PSNR = 26.15 dB
+Image 300: PSNR = 21.16 dB
+Image 301: PSNR = 21.91 dB
+Image 302: PSNR = 24.87 dB
+Image 303: PSNR = 25.99 dB
+Image 304: PSNR = 19.21 dB
+Image 305: PSNR = 25.46 dB
+Image 306: PSNR = 22.72 dB
+Image 307: PSNR = 24.97 dB
+Image 308: PSNR = 24.27 dB
+Image 309: PSNR = 23.58 dB
+Image 310: PSNR = 18.38 dB
+Image 311: PSNR = 25.12 dB
+Image 312: PSNR = 21.20 dB
+Image 313: PSNR = 30.50 dB
+Image 314: PSNR = 20.12 dB
+Image 315: PSNR = 21.78 dB
+Image 316: PSNR = 27.80 dB
+Image 317: PSNR = 28.41 dB
+Image 318: PSNR = 19.53 dB
+Image 319: PSNR = 22.93 dB
+Image 320: PSNR = 23.21 dB
+Image 321: PSNR = 21.95 dB
+Image 322: PSNR = 22.26 dB
+Image 323: PSNR = 25.42 dB
+Image 324: PSNR = 23.64 dB
+Image 325: PSNR = 25.08 dB
+Image 326: PSNR = 20.73 dB
+Image 327: PSNR = 19.69 dB
+Image 328: PSNR = 25.40 dB
+Image 329: PSNR = 21.43 dB
+Image 330: PSNR = 20.12 dB
+Image 331: PSNR = 20.27 dB
+Image 332: PSNR = 25.49 dB
+Image 333: PSNR = 23.09 dB
+Image 334: PSNR = 19.94 dB
+Image 335: PSNR = 21.95 dB
+Image 336: PSNR = 24.54 dB
+Image 337: PSNR = 26.63 dB
+Image 338: PSNR = 24.08 dB
+Image 339: PSNR = 25.41 dB
+Image 340: PSNR = 24.15 dB
+Image 341: PSNR = 24.93 dB
+Image 342: PSNR = 18.91 dB
+Image 343: PSNR = 25.69 dB
+Image 344: PSNR = 21.05 dB
+Image 345: PSNR = 17.72 dB
+Image 346: PSNR = 19.81 dB
+Image 347: PSNR = 24.96 dB
+Image 348: PSNR = 21.72 dB
+Image 349: PSNR = 24.26 dB
+Image 350: PSNR = 21.33 dB
+Image 351: PSNR = 24.54 dB
+Image 352: PSNR = 19.53 dB
+Image 353: PSNR = 25.67 dB
+Image 354: PSNR = 26.98 dB
+Image 355: PSNR = 23.22 dB
+Image 356: PSNR = 19.99 dB
+Image 357: PSNR = 25.24 dB
+Image 358: PSNR = 26.31 dB
+Image 359: PSNR = 22.42 dB
+Image 360: PSNR = 20.69 dB
+Image 361: PSNR = 23.09 dB
+Image 362: PSNR = 19.51 dB
+Image 363: PSNR = 23.72 dB
+Image 364: PSNR = 23.04 dB
+Image 365: PSNR = 23.51 dB
+Image 366: PSNR = 14.18 dB
+Image 367: PSNR = 22.76 dB
+Image 368: PSNR = 21.85 dB
+Image 369: PSNR = 20.78 dB
+Image 370: PSNR = 19.59 dB
+Image 371: PSNR = 18.47 dB
+Image 372: PSNR = 17.38 dB
+Image 373: PSNR = 16.24 dB
+Image 374: PSNR = 15.13 dB
+Image 375: PSNR = 24.92 dB
+Image 376: PSNR = 18.48 dB
+Image 377: PSNR = 24.92 dB
+Image 378: PSNR = 24.55 dB
+Image 379: PSNR = 23.90 dB
+Image 380: PSNR = 23.13 dB
+Image 381: PSNR = 22.29 dB
+Image 382: PSNR = 21.39 dB
+Image 383: PSNR = 20.44 dB
+Image 384: PSNR = 19.46 dB
+Image 385: PSNR = 26.64 dB
+Image 386: PSNR = 17.46 dB
+Image 387: PSNR = 26.07 dB
+Image 388: PSNR = 25.13 dB
+Image 389: PSNR = 24.01 dB
+Image 390: PSNR = 22.83 dB
+Image 391: PSNR = 21.68 dB
+Image 392: PSNR = 20.60 dB
+Image 393: PSNR = 19.55 dB
+Image 394: PSNR = 18.50 dB
+Image 395: PSNR = 25.13 dB
+Image 396: PSNR = 14.09 dB
+Image 397: PSNR = 24.21 dB
+Image 398: PSNR = 22.90 dB
+Image 399: PSNR = 21.50 dB
+Image 400: PSNR = 20.13 dB
+Image 401: PSNR = 18.80 dB
+Image 402: PSNR = 17.61 dB
+Image 403: PSNR = 16.43 dB
+Image 404: PSNR = 15.22 dB
+Image 405: PSNR = 25.23 dB
+Image 406: PSNR = 17.44 dB
+Image 407: PSNR = 25.26 dB
+Image 408: PSNR = 24.89 dB
+Image 409: PSNR = 24.17 dB
+Image 410: PSNR = 23.25 dB
+Image 411: PSNR = 22.21 dB
+Image 412: PSNR = 21.10 dB
+Image 413: PSNR = 19.91 dB
+Image 414: PSNR = 18.65 dB
+Image 415: PSNR = 26.11 dB
+Image 416: PSNR = 15.83 dB
+Image 417: PSNR = 25.33 dB
+Image 418: PSNR = 24.13 dB
+Image 419: PSNR = 22.79 dB
+Image 420: PSNR = 21.49 dB
+Image 421: PSNR = 20.28 dB
+Image 422: PSNR = 19.12 dB
+Image 423: PSNR = 18.01 dB
+Image 424: PSNR = 16.91 dB
+Image 425: PSNR = 22.78 dB
+Image 426: PSNR = 16.22 dB
+Image 427: PSNR = 22.95 dB
+Image 428: PSNR = 22.83 dB
+Image 429: PSNR = 22.34 dB
+Image 430: PSNR = 21.46 dB
+Image 431: PSNR = 20.36 dB
+Image 432: PSNR = 19.22 dB
+Image 433: PSNR = 18.13 dB
+Image 434: PSNR = 17.10 dB
+Image 435: PSNR = 20.30 dB
+Image 436: PSNR = 16.78 dB
+Image 437: PSNR = 21.13 dB
+Image 438: PSNR = 21.79 dB
+Image 439: PSNR = 22.19 dB
+Image 440: PSNR = 22.10 dB
+Image 441: PSNR = 21.50 dB
+Image 442: PSNR = 20.55 dB
+Image 443: PSNR = 19.37 dB
+Image 444: PSNR = 18.04 dB
+Image 445: PSNR = 20.23 dB
+Image 446: PSNR = 17.30 dB
+Image 447: PSNR = 20.83 dB
+Image 448: PSNR = 21.29 dB
+Image 449: PSNR = 21.50 dB
+Image 450: PSNR = 21.33 dB
+Image 451: PSNR = 20.88 dB
+Image 452: PSNR = 20.14 dB
+Image 453: PSNR = 19.22 dB
+Image 454: PSNR = 18.25 dB
+Image 455: PSNR = 23.54 dB
+Image 456: PSNR = 15.83 dB
+Image 457: PSNR = 23.89 dB
+Image 458: PSNR = 23.51 dB
+Image 459: PSNR = 22.66 dB
+Image 460: PSNR = 21.56 dB
+Image 461: PSNR = 20.35 dB
+Image 462: PSNR = 19.13 dB
+Image 463: PSNR = 17.97 dB
+Image 464: PSNR = 16.86 dB
+Image 465: PSNR = 18.61 dB
+Image 466: PSNR = 17.16 dB
+Image 467: PSNR = 19.19 dB
+Image 468: PSNR = 19.72 dB
+Image 469: PSNR = 20.13 dB
+Image 470: PSNR = 20.37 dB
+Image 471: PSNR = 20.36 dB
+Image 472: PSNR = 19.99 dB
+Image 473: PSNR = 19.19 dB
+Image 474: PSNR = 18.17 dB
+Image 475: PSNR = 26.17 dB
+Image 476: PSNR = 14.28 dB
+Image 477: PSNR = 25.21 dB
+Image 478: PSNR = 23.74 dB
+Image 479: PSNR = 22.18 dB
+Image 480: PSNR = 20.64 dB
+Image 481: PSNR = 19.11 dB
+Image 482: PSNR = 17.68 dB
+Image 483: PSNR = 16.43 dB
+Image 484: PSNR = 15.30 dB
+Image 485: PSNR = 19.39 dB
+Image 486: PSNR = 15.12 dB
+Image 487: PSNR = 19.73 dB
+Image 488: PSNR = 19.89 dB
+Image 489: PSNR = 19.85 dB
+Image 490: PSNR = 19.56 dB
+Image 491: PSNR = 19.07 dB
+Image 492: PSNR = 18.41 dB
+Image 493: PSNR = 17.49 dB
+Image 494: PSNR = 16.30 dB
+Image 495: PSNR = 23.23 dB
+Image 496: PSNR = 8.85 dB
+Image 497: PSNR = 22.25 dB
+Image 498: PSNR = 20.53 dB
+Image 499: PSNR = 18.58 dB
+Image 500: PSNR = 16.64 dB
+Image 501: PSNR = 14.67 dB
+Image 502: PSNR = 12.77 dB
+Image 503: PSNR = 11.21 dB
+Image 504: PSNR = 9.92 dB
+Image 505: PSNR = 23.55 dB
+Image 506: PSNR = 12.38 dB
+Image 507: PSNR = 22.97 dB
+Image 508: PSNR = 21.73 dB
+Image 509: PSNR = 20.18 dB
+Image 510: PSNR = 18.66 dB
+Image 511: PSNR = 17.30 dB
+Image 512: PSNR = 16.02 dB
+Image 513: PSNR = 14.75 dB
+Image 514: PSNR = 13.54 dB
+Image 515: PSNR = 19.49 dB
+Image 516: PSNR = 14.08 dB
+Image 517: PSNR = 20.21 dB
+Image 518: PSNR = 20.58 dB
+Image 519: PSNR = 20.33 dB
+Image 520: PSNR = 19.54 dB
+Image 521: PSNR = 18.44 dB
+Image 522: PSNR = 17.23 dB
+Image 523: PSNR = 16.05 dB
+Image 524: PSNR = 14.99 dB
+Image 525: PSNR = 17.76 dB
+Image 526: PSNR = 16.82 dB
+Image 527: PSNR = 18.12 dB
+Image 528: PSNR = 18.41 dB
+Image 529: PSNR = 18.56 dB
+Image 530: PSNR = 18.59 dB
+Image 531: PSNR = 18.48 dB
+Image 532: PSNR = 18.24 dB
+Image 533: PSNR = 17.91 dB
+Image 534: PSNR = 17.43 dB
+Image 535: PSNR = 22.75 dB
+Image 536: PSNR = 14.14 dB
+Image 537: PSNR = 23.14 dB
+Image 538: PSNR = 22.61 dB
+Image 539: PSNR = 21.48 dB
+Image 540: PSNR = 20.16 dB
+Image 541: PSNR = 18.88 dB
+Image 542: PSNR = 17.61 dB
+Image 543: PSNR = 16.35 dB
+Image 544: PSNR = 15.19 dB
+Image 545: PSNR = 23.02 dB
+Image 546: PSNR = 15.60 dB
+Image 547: PSNR = 23.61 dB
+Image 548: PSNR = 23.65 dB
+Image 549: PSNR = 22.97 dB
+Image 550: PSNR = 21.85 dB
+Image 551: PSNR = 20.52 dB
+Image 552: PSNR = 19.13 dB
+Image 553: PSNR = 17.83 dB
+Image 554: PSNR = 16.64 dB
+Image 555: PSNR = 21.30 dB
+Image 556: PSNR = 15.33 dB
+Image 557: PSNR = 21.64 dB
+Image 558: PSNR = 21.59 dB
+Image 559: PSNR = 21.17 dB
+Image 560: PSNR = 20.44 dB
+Image 561: PSNR = 19.51 dB
+Image 562: PSNR = 18.51 dB
+Image 563: PSNR = 17.45 dB
+Image 564: PSNR = 16.37 dB
+Image 565: PSNR = 24.48 dB
+Image 566: PSNR = 11.08 dB
+Image 567: PSNR = 23.92 dB
+Image 568: PSNR = 22.46 dB
+Image 569: PSNR = 20.68 dB
+Image 570: PSNR = 18.86 dB
+Image 571: PSNR = 17.13 dB
+Image 572: PSNR = 15.50 dB
+Image 573: PSNR = 13.94 dB
+Image 574: PSNR = 12.44 dB
+Image 575: PSNR = 21.12 dB
+Image 576: PSNR = 18.51 dB
+Image 577: PSNR = 21.53 dB
+Image 578: PSNR = 21.75 dB
+Image 579: PSNR = 21.75 dB
+Image 580: PSNR = 21.52 dB
+Image 581: PSNR = 21.10 dB
+Image 582: PSNR = 20.57 dB
+Image 583: PSNR = 19.93 dB
+Image 584: PSNR = 19.24 dB
+Image 585: PSNR = 22.83 dB
+Image 586: PSNR = 15.80 dB
+Image 587: PSNR = 22.70 dB
+Image 588: PSNR = 22.30 dB
+Image 589: PSNR = 21.64 dB
+Image 590: PSNR = 20.81 dB
+Image 591: PSNR = 19.89 dB
+Image 592: PSNR = 18.91 dB
+Image 593: PSNR = 17.86 dB
+Image 594: PSNR = 16.81 dB
+Image 595: PSNR = 22.91 dB
+Image 596: PSNR = 12.41 dB
+Image 597: PSNR = 21.84 dB
+Image 598: PSNR = 20.68 dB
+Image 599: PSNR = 19.43 dB
+Image 600: PSNR = 18.25 dB
+Image 601: PSNR = 17.03 dB
+Image 602: PSNR = 15.83 dB
+Image 603: PSNR = 14.74 dB
+Image 604: PSNR = 13.65 dB
+Image 605: PSNR = 22.10 dB
+Image 606: PSNR = 14.91 dB
+Image 607: PSNR = 22.03 dB
+Image 608: PSNR = 21.62 dB
+Image 609: PSNR = 20.92 dB
+Image 610: PSNR = 20.02 dB
+Image 611: PSNR = 19.04 dB
+Image 612: PSNR = 18.01 dB
+Image 613: PSNR = 16.95 dB
+Image 614: PSNR = 15.91 dB
+Image 615: PSNR = 22.02 dB
+Image 616: PSNR = 10.19 dB
+Image 617: PSNR = 20.82 dB
+Image 618: PSNR = 19.40 dB
+Image 619: PSNR = 17.93 dB
+Image 620: PSNR = 16.54 dB
+Image 621: PSNR = 15.24 dB
+Image 622: PSNR = 13.99 dB
+Image 623: PSNR = 12.67 dB
+Image 624: PSNR = 11.36 dB
+Image 625: PSNR = 21.56 dB
+Image 626: PSNR = 15.48 dB
+Image 627: PSNR = 21.58 dB
+Image 628: PSNR = 21.32 dB
+Image 629: PSNR = 20.80 dB
+Image 630: PSNR = 20.05 dB
+Image 631: PSNR = 19.21 dB
+Image 632: PSNR = 18.36 dB
+Image 633: PSNR = 17.41 dB
+Image 634: PSNR = 16.42 dB
+Image 635: PSNR = 17.18 dB
+Image 636: PSNR = 19.33 dB
+Image 637: PSNR = 17.57 dB
+Image 638: PSNR = 17.94 dB
+Image 639: PSNR = 18.28 dB
+Image 640: PSNR = 18.58 dB
+Image 641: PSNR = 18.83 dB
+Image 642: PSNR = 19.04 dB
+Image 643: PSNR = 19.20 dB
+Image 644: PSNR = 19.30 dB
+Image 645: PSNR = 20.73 dB
+Image 646: PSNR = 14.75 dB
+Image 647: PSNR = 20.72 dB
+Image 648: PSNR = 20.53 dB
+Image 649: PSNR = 20.06 dB
+Image 650: PSNR = 19.35 dB
+Image 651: PSNR = 18.53 dB
+Image 652: PSNR = 17.61 dB
+Image 653: PSNR = 16.65 dB
+Image 654: PSNR = 15.69 dB
+Image 655: PSNR = 21.37 dB
+Image 656: PSNR = 10.00 dB
+Image 657: PSNR = 20.20 dB
+Image 658: PSNR = 18.78 dB
+Image 659: PSNR = 17.41 dB
+Image 660: PSNR = 16.14 dB
+Image 661: PSNR = 15.00 dB
+Image 662: PSNR = 13.82 dB
+Image 663: PSNR = 12.55 dB
+Image 664: PSNR = 11.22 dB
+Image 665: PSNR = 23.63 dB
+Image 666: PSNR = 14.76 dB
+Image 667: PSNR = 23.53 dB
+Image 668: PSNR = 22.97 dB
+Image 669: PSNR = 21.99 dB
+Image 670: PSNR = 20.87 dB
+Image 671: PSNR = 19.70 dB
+Image 672: PSNR = 18.55 dB
+Image 673: PSNR = 17.30 dB
+Image 674: PSNR = 15.99 dB
+Image 675: PSNR = 25.09 dB
+Image 676: PSNR = 14.98 dB
+Image 677: PSNR = 24.48 dB
+Image 678: PSNR = 23.53 dB
+Image 679: PSNR = 22.17 dB
+Image 680: PSNR = 20.75 dB
+Image 681: PSNR = 19.39 dB
+Image 682: PSNR = 18.17 dB
+Image 683: PSNR = 17.04 dB
+Image 684: PSNR = 15.99 dB
+Image 685: PSNR = 22.79 dB
+Image 686: PSNR = 17.70 dB
+Image 687: PSNR = 23.31 dB
+Image 688: PSNR = 23.57 dB
+Image 689: PSNR = 23.46 dB
+Image 690: PSNR = 22.97 dB
+Image 691: PSNR = 22.15 dB
+Image 692: PSNR = 21.03 dB
+Image 693: PSNR = 19.80 dB
+Image 694: PSNR = 18.68 dB
+Image 695: PSNR = 23.05 dB
+Image 696: PSNR = 16.81 dB
+Image 697: PSNR = 23.34 dB
+Image 698: PSNR = 23.31 dB
+Image 699: PSNR = 22.89 dB
+Image 700: PSNR = 22.11 dB
+Image 701: PSNR = 21.12 dB
+Image 702: PSNR = 20.00 dB
+Image 703: PSNR = 18.85 dB
+Image 704: PSNR = 17.78 dB
+Image 705: PSNR = 21.69 dB
+Image 706: PSNR = 15.25 dB
+Image 707: PSNR = 21.34 dB
+Image 708: PSNR = 20.82 dB
+Image 709: PSNR = 20.17 dB
+Image 710: PSNR = 19.43 dB
+Image 711: PSNR = 18.62 dB
+Image 712: PSNR = 17.79 dB
+Image 713: PSNR = 16.97 dB
+Image 714: PSNR = 16.12 dB
+Image 715: PSNR = 23.59 dB
+Image 716: PSNR = 14.47 dB
+Image 717: PSNR = 22.25 dB
+Image 718: PSNR = 21.06 dB
+Image 719: PSNR = 19.96 dB
+Image 720: PSNR = 18.88 dB
+Image 721: PSNR = 17.92 dB
+Image 722: PSNR = 16.98 dB
+Image 723: PSNR = 16.10 dB
+Image 724: PSNR = 15.28 dB
+Image 725: PSNR = 24.64 dB
+Image 726: PSNR = 17.77 dB
+Image 727: PSNR = 24.58 dB
+Image 728: PSNR = 24.05 dB
+Image 729: PSNR = 23.19 dB
+Image 730: PSNR = 22.21 dB
+Image 731: PSNR = 21.21 dB
+Image 732: PSNR = 20.24 dB
+Image 733: PSNR = 19.35 dB
+Image 734: PSNR = 18.53 dB
+Image 735: PSNR = 21.78 dB
+Image 736: PSNR = 11.64 dB
+Image 737: PSNR = 22.00 dB
+Image 738: PSNR = 21.45 dB
+Image 739: PSNR = 20.35 dB
+Image 740: PSNR = 18.94 dB
+Image 741: PSNR = 17.34 dB
+Image 742: PSNR = 15.73 dB
+Image 743: PSNR = 14.19 dB
+Image 744: PSNR = 12.83 dB
+Image 745: PSNR = 25.27 dB
+Image 746: PSNR = 16.72 dB
+Image 747: PSNR = 24.46 dB
+Image 748: PSNR = 23.52 dB
+Image 749: PSNR = 22.65 dB
+Image 750: PSNR = 21.77 dB
+Image 751: PSNR = 20.79 dB
+Image 752: PSNR = 19.90 dB
+Image 753: PSNR = 18.95 dB
+Image 754: PSNR = 17.82 dB
+Image 755: PSNR = 18.39 dB
+Image 756: PSNR = 15.76 dB
+Image 757: PSNR = 18.86 dB
+Image 758: PSNR = 19.19 dB
+Image 759: PSNR = 19.34 dB
+Image 760: PSNR = 19.18 dB
+Image 761: PSNR = 18.71 dB
+Image 762: PSNR = 18.19 dB
+Image 763: PSNR = 17.42 dB
+Image 764: PSNR = 16.55 dB
+Image 765: PSNR = 23.35 dB
+Image 766: PSNR = 8.77 dB
+Image 767: PSNR = 21.97 dB
+Image 768: PSNR = 19.37 dB
+Image 769: PSNR = 16.94 dB
+Image 770: PSNR = 14.86 dB
+Image 771: PSNR = 13.19 dB
+Image 772: PSNR = 11.80 dB
+Image 773: PSNR = 10.58 dB
+Image 774: PSNR = 9.57 dB
+Image 775: PSNR = 21.75 dB
+Image 776: PSNR = 19.26 dB
+Image 777: PSNR = 22.11 dB
+Image 778: PSNR = 22.34 dB
+Image 779: PSNR = 22.44 dB
+Image 780: PSNR = 22.39 dB
+Image 781: PSNR = 22.11 dB
+Image 782: PSNR = 21.58 dB
+Image 783: PSNR = 20.85 dB
+Image 784: PSNR = 20.03 dB
+Image 785: PSNR = 22.05 dB
+Image 786: PSNR = 12.03 dB
+Image 787: PSNR = 22.05 dB
+Image 788: PSNR = 21.30 dB
+Image 789: PSNR = 20.09 dB
+Image 790: PSNR = 18.68 dB
+Image 791: PSNR = 17.23 dB
+Image 792: PSNR = 15.99 dB
+Image 793: PSNR = 14.74 dB
+Image 794: PSNR = 13.29 dB
+Image 795: PSNR = 20.63 dB
+Image 796: PSNR = 19.15 dB
+Image 797: PSNR = 21.50 dB
+Image 798: PSNR = 22.29 dB
+Image 799: PSNR = 22.90 dB
+Image 800: PSNR = 23.24 dB
+Image 801: PSNR = 23.24 dB
+Image 802: PSNR = 22.74 dB
+Image 803: PSNR = 21.72 dB
+Image 804: PSNR = 20.45 dB
+Image 805: PSNR = 24.22 dB
+Image 806: PSNR = 13.46 dB
+Image 807: PSNR = 23.04 dB
+Image 808: PSNR = 21.74 dB
+Image 809: PSNR = 20.47 dB
+Image 810: PSNR = 19.25 dB
+Image 811: PSNR = 18.09 dB
+Image 812: PSNR = 16.95 dB
+Image 813: PSNR = 15.77 dB
+Image 814: PSNR = 14.60 dB
+Image 815: PSNR = 22.82 dB
+Image 816: PSNR = 16.78 dB
+Image 817: PSNR = 23.13 dB
+Image 818: PSNR = 23.04 dB
+Image 819: PSNR = 22.52 dB
+Image 820: PSNR = 21.69 dB
+Image 821: PSNR = 20.70 dB
+Image 822: PSNR = 19.69 dB
+Image 823: PSNR = 18.70 dB
+Image 824: PSNR = 17.73 dB
+Image 825: PSNR = 23.43 dB
+Image 826: PSNR = 15.13 dB
+Image 827: PSNR = 23.46 dB
+Image 828: PSNR = 22.92 dB
+Image 829: PSNR = 21.93 dB
+Image 830: PSNR = 20.72 dB
+Image 831: PSNR = 19.49 dB
+Image 832: PSNR = 18.33 dB
+Image 833: PSNR = 17.21 dB
+Image 834: PSNR = 16.14 dB
+Image 835: PSNR = 23.02 dB
+Image 836: PSNR = 15.03 dB
+Image 837: PSNR = 23.50 dB
+Image 838: PSNR = 23.38 dB
+Image 839: PSNR = 22.71 dB
+Image 840: PSNR = 21.62 dB
+Image 841: PSNR = 20.33 dB
+Image 842: PSNR = 18.98 dB
+Image 843: PSNR = 17.57 dB
+Image 844: PSNR = 16.23 dB
+Image 845: PSNR = 22.88 dB
+Image 846: PSNR = 17.04 dB
+Image 847: PSNR = 23.34 dB
+Image 848: PSNR = 23.50 dB
+Image 849: PSNR = 23.26 dB
+Image 850: PSNR = 22.68 dB
+Image 851: PSNR = 21.81 dB
+Image 852: PSNR = 20.75 dB
+Image 853: PSNR = 19.54 dB
+Image 854: PSNR = 18.30 dB
+Image 855: PSNR = 23.84 dB
+Image 856: PSNR = 15.33 dB
+Image 857: PSNR = 24.10 dB
+Image 858: PSNR = 23.85 dB
+Image 859: PSNR = 23.09 dB
+Image 860: PSNR = 21.92 dB
+Image 861: PSNR = 20.58 dB
+Image 862: PSNR = 19.18 dB
+Image 863: PSNR = 17.79 dB
+Image 864: PSNR = 16.46 dB
+Image 865: PSNR = 25.22 dB
+Image 866: PSNR = 26.70 dB
+Image 867: PSNR = 28.45 dB
+Image 868: PSNR = 15.72 dB
+Image 869: PSNR = 25.13 dB
+Image 870: PSNR = 20.40 dB
+Image 871: PSNR = 22.15 dB
+Image 872: PSNR = 18.74 dB
+Image 873: PSNR = 24.67 dB
+Image 874: PSNR = 25.71 dB
+Image 875: PSNR = 24.83 dB
+Image 876: PSNR = 21.58 dB
+Image 877: PSNR = 17.97 dB
+Image 878: PSNR = 25.09 dB
+Image 879: PSNR = 22.48 dB
+Image 880: PSNR = 18.16 dB
+Image 881: PSNR = 20.19 dB
+Image 882: PSNR = 23.58 dB
+Image 883: PSNR = 24.60 dB
+Image 884: PSNR = 25.98 dB
+Image 885: PSNR = 24.20 dB
+Image 886: PSNR = 20.99 dB
+Image 887: PSNR = 24.57 dB
+Image 888: PSNR = 23.08 dB
+Image 889: PSNR = 24.55 dB
+Image 890: PSNR = 24.86 dB
+Image 891: PSNR = 24.11 dB
+Image 892: PSNR = 25.40 dB
+Image 893: PSNR = 21.60 dB
+Image 894: PSNR = 18.89 dB
+Image 895: PSNR = 21.24 dB
+Image 896: PSNR = 23.21 dB
+Image 897: PSNR = 21.51 dB
+Image 898: PSNR = 19.12 dB
+Image 899: PSNR = 21.24 dB
+Image 900: PSNR = 25.15 dB
+Image 901: PSNR = 17.00 dB
+Image 902: PSNR = 18.29 dB
+Image 903: PSNR = 23.39 dB
+Image 904: PSNR = 25.03 dB
+Image 905: PSNR = 21.87 dB
+Image 906: PSNR = 26.28 dB
+Image 907: PSNR = 24.63 dB
+Image 908: PSNR = 26.55 dB
+Image 909: PSNR = 23.39 dB
+Image 910: PSNR = 26.61 dB
+Image 911: PSNR = 26.17 dB
+Image 912: PSNR = 22.76 dB
+Image 913: PSNR = 23.04 dB
+Image 914: PSNR = 22.63 dB
+Image 915: PSNR = 22.51 dB
+Image 916: PSNR = 21.13 dB
+Image 917: PSNR = 22.91 dB
+Image 918: PSNR = 20.34 dB
+Image 919: PSNR = 25.37 dB
+Image 920: PSNR = 24.03 dB
+Image 921: PSNR = 27.69 dB
+Image 922: PSNR = 24.05 dB
+Image 923: PSNR = 23.06 dB
+Image 924: PSNR = 21.15 dB
+Image 925: PSNR = 24.06 dB
+Image 926: PSNR = 19.56 dB
+Image 927: PSNR = 24.58 dB
+Image 928: PSNR = 20.92 dB
+Image 929: PSNR = 19.08 dB
+Image 930: PSNR = 19.36 dB
+Image 931: PSNR = 20.26 dB
+Image 932: PSNR = 27.17 dB
+Image 933: PSNR = 18.41 dB
+Image 934: PSNR = 23.41 dB
+Image 935: PSNR = 27.51 dB
+Image 936: PSNR = 26.30 dB
+Image 937: PSNR = 25.41 dB
+Image 938: PSNR = 25.44 dB
+Image 939: PSNR = 21.64 dB
+Image 940: PSNR = 23.05 dB
+Image 941: PSNR = 27.87 dB
+Image 942: PSNR = 24.47 dB
+Image 943: PSNR = 26.85 dB
+Image 944: PSNR = 22.43 dB
+Image 945: PSNR = 24.31 dB
+Image 946: PSNR = 21.24 dB
+Image 947: PSNR = 28.16 dB
+Image 948: PSNR = 26.76 dB
+Image 949: PSNR = 23.11 dB
+Image 950: PSNR = 20.14 dB
+Image 951: PSNR = 23.44 dB
+Image 952: PSNR = 25.62 dB
+Image 953: PSNR = 25.38 dB
+Image 954: PSNR = 24.81 dB
+Image 955: PSNR = 22.03 dB
+Image 956: PSNR = 20.70 dB
+Image 957: PSNR = 24.72 dB
+Image 958: PSNR = 27.90 dB
+Image 959: PSNR = 21.37 dB
+Image 960: PSNR = 21.78 dB
+Image 961: PSNR = 23.67 dB
+Image 962: PSNR = 23.40 dB
+Image 963: PSNR = 25.95 dB
+Image 964: PSNR = 27.05 dB
+Image 965: PSNR = 25.05 dB
+Image 966: PSNR = 23.30 dB
+Image 967: PSNR = 25.82 dB
+Image 968: PSNR = 24.46 dB
+Image 969: PSNR = 22.77 dB
+Image 970: PSNR = 20.92 dB
+Image 971: PSNR = 19.26 dB
+Image 972: PSNR = 24.33 dB
+Image 973: PSNR = 22.17 dB
+Image 974: PSNR = 22.24 dB
+Image 975: PSNR = 25.11 dB
+Image 976: PSNR = 20.20 dB
+Image 977: PSNR = 23.35 dB
+Image 978: PSNR = 20.63 dB
+Image 979: PSNR = 25.23 dB
+Image 980: PSNR = 21.91 dB
+Image 981: PSNR = 23.82 dB
+Image 982: PSNR = 24.62 dB
+Image 983: PSNR = 24.61 dB
+Image 984: PSNR = 23.38 dB
+Image 985: PSNR = 22.81 dB
+Image 986: PSNR = 23.71 dB
+Image 987: PSNR = 27.12 dB
+Image 988: PSNR = 24.62 dB
+Image 989: PSNR = 18.87 dB
+Image 990: PSNR = 21.19 dB
+Image 991: PSNR = 26.93 dB
+Image 992: PSNR = 24.75 dB
+Image 993: PSNR = 26.79 dB
+Image 994: PSNR = 27.83 dB
+Image 995: PSNR = 19.93 dB
+Image 996: PSNR = 25.09 dB
+Image 997: PSNR = 26.87 dB
+Image 998: PSNR = 19.38 dB
+Image 999: PSNR = 23.35 dB
+Image 1000: PSNR = 25.10 dB
+
+Average PSNR: 21.30 dB
+
+____________________________________________________________________________________________________
+
+
+
+Starting Epoch 1/20
+Epoch 1, Batch 0/750
+Epoch 1, Batch 100/750
+Epoch 1, Batch 200/750
+Epoch 1, Batch 300/750
+Epoch 1, Batch 400/750
+Epoch 1, Batch 500/750
+Epoch 1, Batch 600/750
+Epoch 1, Batch 700/750
+Finished Epoch [1/20], Average Loss: 0.0176
+
+Starting Epoch 2/20
+Epoch 2, Batch 0/750
+Epoch 2, Batch 100/750
+Epoch 2, Batch 200/750
+Epoch 2, Batch 300/750
+Epoch 2, Batch 400/750
+Epoch 2, Batch 500/750
+Epoch 2, Batch 600/750
+Epoch 2, Batch 700/750
+Finished Epoch [2/20], Average Loss: 0.0172
+
+Starting Epoch 3/20
+Epoch 3, Batch 0/750
+Epoch 3, Batch 100/750
+Epoch 3, Batch 200/750
+Epoch 3, Batch 300/750
+Epoch 3, Batch 400/750
+Epoch 3, Batch 500/750
+Epoch 3, Batch 600/750
+Epoch 3, Batch 700/750
+Finished Epoch [3/20], Average Loss: 0.0174
+
+Starting Epoch 4/20
+Epoch 4, Batch 0/750
+Epoch 4, Batch 100/750
+Epoch 4, Batch 200/750
+Epoch 4, Batch 300/750
+Epoch 4, Batch 400/750
+Epoch 4, Batch 500/750
+Epoch 4, Batch 600/750
+Epoch 4, Batch 700/750
+Finished Epoch [4/20], Average Loss: 0.0168
+
+Starting Epoch 5/20
+Epoch 5, Batch 0/750
+Epoch 5, Batch 100/750
+Epoch 5, Batch 200/750
+Epoch 5, Batch 300/750
+Epoch 5, Batch 400/750
+Epoch 5, Batch 500/750
+Epoch 5, Batch 600/750
+Epoch 5, Batch 700/750
+Finished Epoch [5/20], Average Loss: 0.0164
+
+Starting Epoch 6/20
+Epoch 6, Batch 0/750
+Epoch 6, Batch 100/750
+Epoch 6, Batch 200/750
+Epoch 6, Batch 300/750
+Epoch 6, Batch 400/750
+Epoch 6, Batch 500/750
+Epoch 6, Batch 600/750
+Epoch 6, Batch 700/750
+Finished Epoch [6/20], Average Loss: 0.0171
+
+Starting Epoch 7/20
+Epoch 7, Batch 0/750
+Epoch 7, Batch 100/750
+Epoch 7, Batch 200/750
+Epoch 7, Batch 300/750
+Epoch 7, Batch 400/750
+Epoch 7, Batch 500/750
+Epoch 7, Batch 600/750
+Epoch 7, Batch 700/750
+Finished Epoch [7/20], Average Loss: 0.0163
+
+Starting Epoch 8/20
+Epoch 8, Batch 0/750
+Epoch 8, Batch 100/750
+Epoch 8, Batch 200/750
+Epoch 8, Batch 300/750
+Epoch 8, Batch 400/750
+Epoch 8, Batch 500/750
+Epoch 8, Batch 600/750
+Epoch 8, Batch 700/750
+Finished Epoch [8/20], Average Loss: 0.0161
+
+Starting Epoch 9/20
+Epoch 9, Batch 0/750
+Epoch 9, Batch 100/750
+Epoch 9, Batch 200/750
+Epoch 9, Batch 300/750
+Epoch 9, Batch 400/750
+Epoch 9, Batch 500/750
+Epoch 9, Batch 600/750
+Epoch 9, Batch 700/750
+Finished Epoch [9/20], Average Loss: 0.0159
+
+Starting Epoch 10/20
+Epoch 10, Batch 0/750
+Epoch 10, Batch 100/750
+Epoch 10, Batch 200/750
+Epoch 10, Batch 300/750
+Epoch 10, Batch 400/750
+Epoch 10, Batch 500/750
+Epoch 10, Batch 600/750
+Epoch 10, Batch 700/750
+Finished Epoch [10/20], Average Loss: 0.0159
+
+Starting Epoch 11/20
+Epoch 11, Batch 0/750
+Epoch 11, Batch 100/750
+Epoch 11, Batch 200/750
+Epoch 11, Batch 300/750
+Epoch 11, Batch 400/750
+Epoch 11, Batch 500/750
+Epoch 11, Batch 600/750
+Epoch 11, Batch 700/750
+Finished Epoch [11/20], Average Loss: 0.0161
+
+Starting Epoch 12/20
+Epoch 12, Batch 0/750
+Epoch 12, Batch 100/750
+Epoch 12, Batch 200/750
+Epoch 12, Batch 300/750
+Epoch 12, Batch 400/750
+Epoch 12, Batch 500/750
+Epoch 12, Batch 600/750
+Epoch 12, Batch 700/750
+Finished Epoch [12/20], Average Loss: 0.0158
+
+Starting Epoch 13/20
+Epoch 13, Batch 0/750
+Epoch 13, Batch 100/750
+Epoch 13, Batch 200/750
+Epoch 13, Batch 300/750
+Epoch 13, Batch 400/750
+Epoch 13, Batch 500/750
+Epoch 13, Batch 600/750
+Epoch 13, Batch 700/750
+Finished Epoch [13/20], Average Loss: 0.0154
+
+Starting Epoch 14/20
+Epoch 14, Batch 0/750
+Epoch 14, Batch 100/750
+Epoch 14, Batch 200/750
+Epoch 14, Batch 300/750
+Epoch 14, Batch 400/750
+Epoch 14, Batch 500/750
+Epoch 14, Batch 600/750
+Epoch 14, Batch 700/750
+Finished Epoch [14/20], Average Loss: 0.0155
+
+Starting Epoch 15/20
+Epoch 15, Batch 0/750
+Epoch 15, Batch 100/750
+Epoch 15, Batch 200/750
+Epoch 15, Batch 300/750
+Epoch 15, Batch 400/750
+Epoch 15, Batch 500/750
+Epoch 15, Batch 600/750
+Epoch 15, Batch 700/750
+Finished Epoch [15/20], Average Loss: 0.0152
+
+Starting Epoch 16/20
+Epoch 16, Batch 0/750
+Epoch 16, Batch 100/750
+Epoch 16, Batch 200/750
+Epoch 16, Batch 300/750
+Epoch 16, Batch 400/750
+Epoch 16, Batch 500/750
+Epoch 16, Batch 600/750
+Epoch 16, Batch 700/750
+Finished Epoch [16/20], Average Loss: 0.0151
+
+Starting Epoch 17/20
+Epoch 17, Batch 0/750
+Epoch 17, Batch 100/750
+Epoch 17, Batch 200/750
+Epoch 17, Batch 300/750
+Epoch 17, Batch 400/750
+Epoch 17, Batch 500/750
+Epoch 17, Batch 600/750
+Epoch 17, Batch 700/750
+Finished Epoch [17/20], Average Loss: 0.0148
+
+Starting Epoch 18/20
+Epoch 18, Batch 0/750
+Epoch 18, Batch 100/750
+Epoch 18, Batch 200/750
+Epoch 18, Batch 300/750
+Epoch 18, Batch 400/750
+Epoch 18, Batch 500/750
+Epoch 18, Batch 600/750
+Epoch 18, Batch 700/750
+Finished Epoch [18/20], Average Loss: 0.0149
+
+Starting Epoch 19/20
+Epoch 19, Batch 0/750
+Epoch 19, Batch 100/750
+Epoch 19, Batch 200/750
+Epoch 19, Batch 300/750
+Epoch 19, Batch 400/750
+Epoch 19, Batch 500/750
+Epoch 19, Batch 600/750
+Epoch 19, Batch 700/750
+Finished Epoch [19/20], Average Loss: 0.0145
+
+Starting Epoch 20/20
+Epoch 20, Batch 0/750
+Epoch 20, Batch 100/750
+Epoch 20, Batch 200/750
+Epoch 20, Batch 300/750
+Epoch 20, Batch 400/750
+Epoch 20, Batch 500/750
+Epoch 20, Batch 600/750
+Epoch 20, Batch 700/750
+Finished Epoch [20/20], Average Loss: 0.0144
+Model saved at: C:\Users\Shivanjali\Music\RESIDE-6K\dehazing_cnn.pth
+
